@@ -4,5 +4,4 @@ A simple Calculator application to understand how views work alongside their JAV
 
 *There is a glitch in between where I was implementing the functionality without adding the specific IDs and onClickListeners on each button
 
-This is how it should look like it in the end : 
-![Screenshot](https://drive.google.com/file/d/0B76BuJcKjuxqZnNnZ1NxWllMTjA/view?usp=sharing)
+[This](https://drive.google.com/file/d/0B76BuJcKjuxqZnNnZ1NxWllMTjA/view?usp=sharing) is how it should look like it in the end : 
